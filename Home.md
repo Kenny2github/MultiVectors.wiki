@@ -1,1 +1,1 @@
-Welcome to the MultiVectors wiki!
+See [docs.md](../../blob/main/docs.md)
